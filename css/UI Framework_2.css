@@ -1,0 +1,104 @@
+@font-face {
+    font-family: Amin;
+    src: url('Font/Iranian\ Sans.ttf');
+}
+
+.btn_old{
+    background-color: rgb(33, 178, 105);
+    color: rgb(214, 214, 214);
+    background-color: rgb(104, 104, 104);
+    border: 1px solid rgb(255, 255, 255);
+    margin: 10px;
+    padding: 20px 25px 30px 40px;
+    text-align: center;
+    width: 200px;
+    min-width: 80px;
+}
+
+
+button{
+    font-size: 20px;
+    font-family: Amin;
+
+}
+
+body{
+    background-image: url("../back.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: Amin;
+}
+
+.div1{
+    background-color: rgba(0, 0, 0, 0.4);
+    height: 60px;
+    direction: rtl;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: bold;
+    display: block;
+    transition: 0.5s;
+    border-radius: 15px;
+    color: white;
+}
+
+.div1:hover{
+    background-color: rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    font-size: 20px; 
+    font-weight: normal; 
+
+
+}
+
+.img1{
+    width: 100%;
+    max-width: 400px;
+    opacity: 0.5;
+    transition: 1s;
+    border-radius: 15px;
+    box-shadow: 0px 0px 0px 0px red;
+}
+
+.img1:hover{
+    opacity: 1;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.bg-body-tertiary{
+      background-color: #ffffff8c !important;
+      box-shadow: 0px 0px 7px 4px #0000004f; 
+
+}
+
+.div2{
+    background-color: red;
+
+    height: 100px;
+    display: block;
+}
+
+.div_in{
+    background-color: blue;
+    height: 50px;
+}
